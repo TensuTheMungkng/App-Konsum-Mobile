@@ -1,0 +1,5 @@
+{
+  "name": "Kube",
+  "description": "Solusi praktis pasokan es batu kristal untuk konsumen harian maupun mitra UMKM. Pesan instan, lacak pengiriman real-time, kelola riwayat transaksi, dan chat langsung dengan admin serta kurir.",
+  "requestFramePermissions": ["geolocation"]
+}
